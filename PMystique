@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMoraLux - روابط</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+            color: #fff;
+            text-align: center;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            padding: 20px;
+        }
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid gold;
+            margin-top: 40px;
+            object-fit: cover;
+        }
+        h1 {
+            margin-top: 15px;
+            font-size: 2em;
+            color: gold;
+        }
+        p {
+            color: #bbb;
+        }
+        .links {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .link-btn {
+            display: block;
+            padding: 15px;
+            background: gold;
+            color: #000;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .link-btn:hover {
+            background: #ffd700;
+            transform: scale(1.05);
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.8em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/120" alt="PMoraLux" class="profile-pic">
+        <h1>PMoraLux</h1>
+        <p>🌟 روابط مهمة - تابعني هنا 🌟</p>
+
+        <div class="links">
+            <a href="https://instagram.com" class="link-btn">📷 Instagram</a>
+            <a href="https://youtube.com" class="link-btn">▶️ YouTube</a>
+            <a href="https://tiktok.com" class="link-btn">🎵 TikTok</a>
+            <a href="https://facebook.com" class="link-btn">📘 Facebook</a>
+        </div>
+
+        <footer>© 2025 PMoraLux - جميع الحقوق محفوظة</footer>
+    </div>
+
+</body>
+</html>
